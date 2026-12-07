@@ -63,7 +63,7 @@ export default function ContractPage() {
                 {record.commit && (
                   <Row label="Source commit">
                     <a className="text-primary hover:underline font-mono" target="_blank" rel="noreferrer"
-                      href={`https://github.com/ComplyRail/complyrail-app/commit/${record.commit}`}>{record.commit.slice(0, 7)}</a>
+                      href={`https://github.com/Anchor-trust/Anchor-trust-complyrail-app/commit/${record.commit}`}>{record.commit.slice(0, 7)}</a>
                   </Row>
                 )}
               </>

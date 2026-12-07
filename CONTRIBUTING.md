@@ -23,8 +23,8 @@ Install the Stellar CLI by following the [official guide](https://developers.ste
 ## 2. Get the code and install dependencies
 
 ```bash
-git clone https://github.com/ComplyRail/complyrail-app.git
-cd complyrail-app
+git clone https://github.com/ComplyRail/Anchor-trust-complyrail-app.git
+cd Anchor-trust-complyrail-app
 npm install --legacy-peer-deps
 ```
 

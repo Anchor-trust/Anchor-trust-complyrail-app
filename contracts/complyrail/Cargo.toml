@@ -3,7 +3,7 @@ name = "complyrail"
 version = "0.1.0"
 description = "On-chain FATF Travel Rule enforcement for Stellar anchors"
 license = "Apache-2.0"
-repository = "https://github.com/ComplyRail/complyrail-app"
+repository = "https://github.com/Anchor-trust/Anchor-trust-complyrail-app"
 publish = false
 edition = "2021"
 

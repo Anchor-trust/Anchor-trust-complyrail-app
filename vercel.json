@@ -1,8 +1,0 @@
-{
-  "crons": [
-    {
-      "path": "/api/audit/index",
-      "schedule": "0 0 * * *"
-    }
-  ]
-}
